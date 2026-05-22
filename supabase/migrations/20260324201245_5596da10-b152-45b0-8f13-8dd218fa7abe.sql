@@ -1,0 +1,1 @@
+DROP FUNCTION IF EXISTS public.invoke_cleanup_flash_sales();

@@ -1,0 +1,1 @@
+REVOKE SELECT (purchase_price) ON public.products FROM anon, authenticated;

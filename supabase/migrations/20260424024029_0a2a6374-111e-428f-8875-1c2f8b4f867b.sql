@@ -1,0 +1,1 @@
+UPDATE public.product_sections SET is_active = false WHERE slug = 'trousseau';

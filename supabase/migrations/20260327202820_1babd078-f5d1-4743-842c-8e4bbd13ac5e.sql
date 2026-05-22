@@ -1,0 +1,2 @@
+ALTER TABLE public.banners ADD COLUMN IF NOT EXISTS slide_images jsonb DEFAULT '{"desktop":[],"tablet":[],"mobile":[]}'::jsonb;
+COMMENT ON COLUMN public.banners.slide_images IS 'Multiple slide images per device: {desktop: string[], tablet: string[], mobile: string[]}';

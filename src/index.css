@@ -1,0 +1,229 @@
+/* Self-hosted Roboto variable font — eliminates render-blocking Google Fonts chain */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/fonts/roboto-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 200 31% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 31% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 31% 10%;
+
+    --primary: 204 38% 47%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-dark: 204 38% 39%;
+    --primary-dark-foreground: 0 0% 100%;
+
+    --primary-light: 204 33% 53%;
+
+    --accent-gold: 51 100% 50%;
+    --accent-gold-foreground: 0 0% 7%;
+    --accent-gold-light: 48 100% 93%;
+
+    --success: 120 100% 23%;
+    --star-rating: 27 76% 49%;
+
+    --nav-inactive: 213 16% 43%;
+    --nav-active: 213 50% 34%;
+
+    --wa-teal-dark: 174 85% 18%;
+    --wa-teal-medium: 173 75% 31%;
+    --wa-green-main: 142 70% 49%;
+    --wa-green-light: 100 78% 89%;
+    --wa-bg-chat: 30 18% 90%;
+    --wa-flash-red: 4 100% 59%;
+    --telegram-header: 216 30% 46%;
+    --telegram-accent: 195 79% 55%;
+
+    --secondary: 30 18% 90%;
+    --secondary-foreground: 200 31% 10%;
+
+    --muted: 30 10% 88%;
+    --muted-foreground: 200 10% 47%;
+
+    --accent: 204 38% 47%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 4 100% 59%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 10% 85%;
+    --input: 30 10% 92%;
+    --ring: 204 38% 47%;
+
+    --radius: 0.75rem;
+
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.06);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 204 38% 47%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Roboto', system-ui, -apple-system, sans-serif;
+    background-color: #F5F0E8;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23b5aa9e' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='0.55'%3E%3Crect x='12' y='10' width='12' height='22' rx='3'/%3E%3Cline x1='16' y1='10' x2='16' y2='5'/%3E%3Cline x1='20' y1='10' x2='20' y2='5'/%3E%3Cline x1='14' y1='5' x2='22' y2='5'/%3E%3Ccircle cx='70' cy='22' r='8'/%3E%3Cellipse cx='70' cy='12' rx='4' ry='2.5'/%3E%3Cline x1='70' y1='15' x2='70' y2='14'/%3E%3Cpath d='M128 16c-2.5-5-9-5-9 1 0 5 9 11 9 11s9-6 9-11c0-6-6.5-6-9-1z'/%3E%3Cpath d='M178 12l2.5 7h7l-6 4.5 2.5 7-6-4.5-6 4.5 2.5-7-6-4.5h7z'/%3E%3Ccircle cx='30' cy='75' r='8'/%3E%3Cline x1='30' y1='83' x2='30' y2='96'/%3E%3Ccircle cx='30' cy='99' r='2.5'/%3E%3Cpath d='M85 65l7-4 5 7-5 2.5v16h-14v-16l-5-2.5 5-7z'/%3E%3Cpath d='M140 78a7 7 0 0 1 13 0 6 6 0 0 1 6 9h-24a6 6 0 0 1 5-9z'/%3E%3Crect x='180' y='68' width='16' height='16' rx='2'/%3E%3Ctext x='188' y='81' text-anchor='middle' font-size='9' fill='%23b5aa9e' stroke='none' font-family='sans-serif'%3EA%3C/text%3E%3Ccircle cx='30' cy='145' r='9'/%3E%3Ccircle cx='23' cy='136' r='3.5'/%3E%3Ccircle cx='37' cy='136' r='3.5'/%3E%3Ccircle cx='27' cy='144' r='1.2'/%3E%3Ccircle cx='33' cy='144' r='1.2'/%3E%3Cellipse cx='95' cy='150' rx='9' ry='7'/%3E%3Ccircle cx='88' cy='143' r='4.5'/%3E%3Cpath d='M83 144h-4l4 2.5z'/%3E%3Cpath d='M160 148l3.5-9 5 6 5-6 3.5 9z'/%3E%3Crect x='160' y='148' width='17' height='4' rx='1'/%3E%3Cellipse cx='145' cy='20' rx='6' ry='9'/%3E%3Ccircle cx='140' cy='8' r='2.5'/%3E%3Ccircle cx='150' cy='8' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+    background-repeat: repeat;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Disable animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide all scrollbars on mobile */
+@media (max-width: 767px) {
+  *::-webkit-scrollbar {
+    display: none;
+  }
+  * {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes bounce-check {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); opacity: 1; }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+/* On-brand image placeholder shimmer — used while product/category images load. */
+.img-shimmer {
+  background-color: #f0f0f0;
+  background-image: linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 1.4s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .img-shimmer { animation: none; }
+}
+
+/* Top progress bar shown during route transitions (NProgress-style). */
+@keyframes nav-progress {
+  0%   { width: 0%;   opacity: 1; }
+  60%  { width: 75%;  opacity: 1; }
+  100% { width: 95%;  opacity: 1; }
+}
+.nav-progress-bar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 2px;
+  background: #3a6a8f;
+  box-shadow: 0 0 6px rgba(58,106,143,0.55);
+  z-index: 9999;
+  pointer-events: none;
+  animation: nav-progress 1.4s ease-out forwards;
+}
+
+/* Banner slider — mobile 370×470, desktop uses clamp */
+.banner-slider-container {
+  max-width: 408px;
+  height: 432px;
+}
+@media (min-width: 768px) {
+  .banner-slider-container {
+    max-width: 100%;
+    height: clamp(774px, 75vw, 1054px);
+  }
+}
+
+/* Trousseau 2-col grid: enforce equal image-tile heights on tablet/desktop */
+@media (min-width: 768px) {
+  .bundle-grid-2 article .grid > div {
+    height: 90px !important;
+  }
+}
+@media (min-width: 1024px) {
+  .bundle-grid-2 article .grid > div {
+    height: 100px !important;
+  }
+}
+
+/* Trousseau 2-col grid: ensure images fill tile, centered, no distortion */
+@media (min-width: 768px) {
+  .bundle-grid-2 article .grid > div > img,
+  .bundle-grid-2 article .grid > div img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+  }
+}

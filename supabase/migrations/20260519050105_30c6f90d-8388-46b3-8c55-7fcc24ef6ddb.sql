@@ -1,0 +1,1 @@
+ALTER TYPE public.parcel_size ADD VALUE IF NOT EXISTS 'very_large';
